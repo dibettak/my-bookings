@@ -1,0 +1,1 @@
+Open index.html to test locally. Hosting over HTTPS is required for full PWA installation and reliable microphone access. Microsoft Outlook creation and automatic email delivery still require Microsoft app registration and sign-in configuration.

@@ -1,1 +1,1 @@
-Open index.html to test locally. Hosting over HTTPS is required for full PWA installation and reliable microphone access. Microsoft Outlook creation and automatic email delivery still require Microsoft app registration and sign-in configuration.
+Microsoft-connected build. Enter the Microsoft application Client ID in the app. Requested scopes: User.Read, Calendars.ReadWrite, Mail.Send. Excel is emailed to dibettak@hotmail.com after export.
